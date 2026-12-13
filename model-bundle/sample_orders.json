@@ -1,0 +1,5602 @@
+[
+  {
+    "sample_id": "T61427-250",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "LATAM",
+      "order_region": "South America",
+      "order_country": "Brasil",
+      "order_state": "Minas Gerais",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.119999997,
+      "order_date": "2017-06-15T16:15:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T74197-23036",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "South Asia",
+      "order_country": "India",
+      "order_state": "Karnataka",
+      "customer_segment": "Consumer",
+      "department_name": "Discs Shop",
+      "category_name": "CDs",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 11.28999996,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.200000003,
+      "order_date": "2017-12-19T02:09:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T64723-7998",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.159999996,
+      "order_date": "2017-08-02T18:59:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.4061,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T69682-18728",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Isla de Francia",
+      "customer_segment": "Consumer",
+      "department_name": "Technology",
+      "category_name": "Cameras",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 452.0400085,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2017-10-14T04:21:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T67368-14297",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Consumer",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2017-09-10T09:39:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.4041,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T72057-20990",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Oceania",
+      "order_country": "Australia",
+      "order_state": "Victoria",
+      "customer_segment": "Corporate",
+      "department_name": "Outdoors",
+      "category_name": "Garden",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 532.5800171,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.01,
+      "order_date": "2017-11-17T20:25:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4081,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T69876-18911",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Galicia",
+      "customer_segment": "Consumer",
+      "department_name": "Technology",
+      "category_name": "Cameras",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 452.0400085,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.090000004,
+      "order_date": "2017-10-17T00:19:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": -0.1119,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T75592-24371",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Oceania",
+      "order_country": "Australia",
+      "order_state": "Victoria",
+      "customer_segment": "Corporate",
+      "department_name": "Pet Shop",
+      "category_name": "Pet Supplies",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 84.40000153,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.200000003,
+      "order_date": "2018-01-08T10:53:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4032,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63116-4188",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.059999999,
+      "order_date": "2017-07-10T07:59:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3908,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T65727-10388",
+    "order": {
+      "shipping_mode": "Same Day",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Catalu\u00f1a",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 0.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.25,
+      "order_date": "2017-08-17T10:44:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.055,
+      "delay_p50": -0.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T73208-22089",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Oceania",
+      "order_country": "Australia",
+      "order_state": "Australia del Sur",
+      "customer_segment": "Consumer",
+      "department_name": "Fitness",
+      "category_name": "Sporting Goods",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 327.75,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.159999996,
+      "order_date": "2017-12-04T15:40:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.4082,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T65318-9413",
+    "order": {
+      "shipping_mode": "Same Day",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Valenciana",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 0.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 4.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2017-08-11T11:27:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.0561,
+      "delay_p50": 0.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T63771-5730",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Auvernia-R\u00f3dano-Alpes",
+      "customer_segment": "Corporate",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 50.0,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.07,
+      "order_date": "2017-07-19T21:28:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.7788,
+      "delay_p50": 2.0076,
+      "delay_p90": 3.9025
+    }
+  },
+  {
+    "sample_id": "T65761-10484",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Hamburgo",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Fishing",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 399.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.029999999,
+      "order_date": "2017-08-17T22:39:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4101,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66667-12670",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Baden-Wurtemberg",
+      "customer_segment": "Consumer",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.090000004,
+      "order_date": "2017-08-31T04:04:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3971,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T64632-7764",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Suecia",
+      "order_state": "Escania",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2017-08-01T11:07:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.493,
+      "delay_p50": 0.05,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T67733-15203",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.059999999,
+      "order_date": "2017-09-15T17:32:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T61771-979",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Berl\u00edn",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.07,
+      "order_date": "2017-06-20T16:46:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.7976,
+      "delay_p50": 2.0075,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T77121-25835",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Vietnam",
+      "order_state": "Ciudad Ho Chi Minh",
+      "customer_segment": "Corporate",
+      "department_name": "Apparel",
+      "category_name": "Women's Clothing",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 215.8200073,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.059999999,
+      "order_date": "2018-01-30T18:34:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T67812-15401",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Suecia",
+      "order_state": "Estocolmo",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.150000006,
+      "order_date": "2017-09-16T21:12:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4734,
+      "delay_p50": 0.05,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T64441-7326",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Schleswig-Holstein",
+      "customer_segment": "Home Office",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.059999999,
+      "order_date": "2017-07-29T16:12:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3935,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T62296-2241",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Austria",
+      "order_state": "Carintia",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.100000001,
+      "order_date": "2017-06-28T08:42:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66062-11200",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Fishing",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 399.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.119999997,
+      "order_date": "2017-08-22T08:06:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3955,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T62971-3868",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Isla de Francia",
+      "customer_segment": "Home Office",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.090000004,
+      "order_date": "2017-07-08T05:11:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T76906-25630",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "South Asia",
+      "order_country": "India",
+      "order_state": "Jammu y Cachemira",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Women's Clothing",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 215.8200073,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.050000001,
+      "order_date": "2018-01-27T15:14:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T68703-17534",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Fishing",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 399.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.090000004,
+      "order_date": "2017-09-29T21:22:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T62056-1661",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Pa\u00edses Bajos",
+      "order_state": "Holanda Meridional",
+      "customer_segment": "Home Office",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.200000003,
+      "order_date": "2017-06-24T20:37:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4037,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T62087-1741",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Consumer",
+      "department_name": "Outdoors",
+      "category_name": "Golf Shoes",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 80.0,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.170000002,
+      "order_date": "2017-06-25T07:29:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3955,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T70907-19897",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Pa\u00edses Bajos",
+      "order_state": "Brabante Septentrional",
+      "customer_segment": "Corporate",
+      "department_name": "Technology",
+      "category_name": "Consumer Electronics",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 252.8800049,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.090000004,
+      "order_date": "2017-11-01T01:31:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4046,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66296-11781",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Portugal",
+      "order_state": "Porto",
+      "customer_segment": "Corporate",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.119999997,
+      "order_date": "2017-08-25T18:05:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": -0.0858,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T65456-9744",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Languedoc-Rosell\u00f3n-Mediod\u00eda-Pirineos",
+      "customer_segment": "Home Office",
+      "department_name": "Fan Shop",
+      "category_name": "Water Sports",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 199.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.25,
+      "order_date": "2017-08-13T11:48:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4129,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T74991-23793",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Oceania",
+      "order_country": "Australia",
+      "order_state": "Nueva Gales del Sur",
+      "customer_segment": "Consumer",
+      "department_name": "Discs Shop",
+      "category_name": "DVDs",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 164.3800049,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.170000002,
+      "order_date": "2017-12-30T16:20:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4004,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63901-6052",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Provenza-Alpes-Costa Azul",
+      "customer_segment": "Home Office",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.119999997,
+      "order_date": "2017-07-21T19:00:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4037,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T75481-24260",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Tailandia",
+      "order_state": "Bangkok",
+      "customer_segment": "Home Office",
+      "department_name": "Discs Shop",
+      "category_name": "Music",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 260.6499939,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2018-01-06T20:00:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.8026,
+      "delay_p50": 1.955,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T72411-21331",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Singapur",
+      "order_state": "Singapur",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Men's Clothing",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 210.8500061,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2017-11-23T00:26:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T65426-9669",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Catalu\u00f1a",
+      "customer_segment": "Corporate",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.180000007,
+      "order_date": "2017-08-13T01:17:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3909,
+      "delay_p50": -0.1627,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66382-11996",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Alsacia-Champa\u00f1a-Ardenas-Lorena",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Water Sports",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 199.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.059999999,
+      "order_date": "2017-08-27T00:13:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T64127-6625",
+    "order": {
+      "shipping_mode": "Same Day",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Isla de Francia",
+      "customer_segment": "Corporate",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 0.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.150000006,
+      "order_date": "2017-07-25T02:11:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.0555,
+      "delay_p50": 0.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T68026-15910",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Breta\u00f1a",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.170000002,
+      "order_date": "2017-09-20T00:11:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63091-4131",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Bremen",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Water Sports",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 199.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-07-09T23:14:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4101,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T73681-22543",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Eastern Asia",
+      "order_country": "Jap\u00f3n",
+      "order_state": "Oita",
+      "customer_segment": "Consumer",
+      "department_name": "Discs Shop",
+      "category_name": "Video Games",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 39.75,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-12-11T13:23:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4036,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T62092-1753",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Provenza-Alpes-Costa Azul",
+      "customer_segment": "Corporate",
+      "department_name": "Golf",
+      "category_name": "Shop By Sport",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 39.99000168,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.100000001,
+      "order_date": "2017-06-25T09:14:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T74707-23523",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Malasia",
+      "order_state": "Kuala Lumpur",
+      "customer_segment": "Consumer",
+      "department_name": "Technology",
+      "category_name": "Consumer Electronics",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 252.8800049,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.029999999,
+      "order_date": "2017-12-26T12:50:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4519,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T74873-23680",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Filipinas",
+      "order_state": "Calabarz\u00f3n",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Crafts",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 461.480011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.01,
+      "order_date": "2017-12-28T22:59:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63851-5931",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Breta\u00f1a",
+      "customer_segment": "Corporate",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.170000002,
+      "order_date": "2017-07-21T01:29:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.7875,
+      "delay_p50": 2.0007,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T68871-17928",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Escocia",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.050000001,
+      "order_date": "2017-10-02T08:13:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3756,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T67676-15083",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Turingia",
+      "customer_segment": "Home Office",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2017-09-14T21:34:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4101,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T62461-2590",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Consumer",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 4.0,
+      "order_item_discount_rate": 0.0,
+      "order_date": "2017-06-30T18:31:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63742-5658",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Home Office",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.170000002,
+      "order_date": "2017-07-19T11:18:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3955,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T72776-21681",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Indonesia",
+      "order_state": "Java Central",
+      "customer_segment": "Consumer",
+      "department_name": "Discs Shop",
+      "category_name": "Music",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 260.6499939,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.029999999,
+      "order_date": "2017-11-28T08:19:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3945,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T61902-1277",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Isla de Francia",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Fishing",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 399.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.050000001,
+      "order_date": "2017-06-22T14:40:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4037,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T76371-25112",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Oceania",
+      "order_country": "Australia",
+      "order_state": "Australia Occidental",
+      "customer_segment": "Home Office",
+      "department_name": "Discs Shop",
+      "category_name": "Video Games",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 39.75,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.159999996,
+      "order_date": "2018-01-19T19:48:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T72966-21857",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Singapur",
+      "order_state": "Singapur",
+      "customer_segment": "Home Office",
+      "department_name": "Pet Shop",
+      "category_name": "Pet Supplies",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 84.40000153,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2017-12-01T02:53:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4024,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T69311-18371",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Corporate",
+      "department_name": "Discs Shop",
+      "category_name": "CDs",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 11.28999996,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2017-10-08T18:22:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4155,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66823-13023",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Catalu\u00f1a",
+      "customer_segment": "Home Office",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.0,
+      "order_date": "2017-09-02T10:43:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.4001,
+      "delay_p50": 0.0431,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T72796-21701",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Pacific Asia",
+      "order_region": "South Asia",
+      "order_country": "India",
+      "order_state": "Kerala",
+      "customer_segment": "Corporate",
+      "department_name": "Discs Shop",
+      "category_name": "Music",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 260.6499939,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.01,
+      "order_date": "2017-11-28T15:19:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.7899,
+      "delay_p50": 2.0004,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T62552-2803",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Baja Sajonia",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.200000003,
+      "order_date": "2017-07-02T02:24:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4046,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66277-11737",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Auvernia-R\u00f3dano-Alpes",
+      "customer_segment": "Consumer",
+      "department_name": "Golf",
+      "category_name": "Shop By Sport",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 39.99000168,
+      "order_item_quantity": 4.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2017-08-25T11:26:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3967,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T70837-19829",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Portugal",
+      "order_state": "Lisboa",
+      "customer_segment": "Consumer",
+      "department_name": "Technology",
+      "category_name": "Computers",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 1500.0,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-10-31T01:00:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3874,
+      "delay_p50": -0.0276,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T64961-8583",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Provenza-Alpes-Costa Azul",
+      "customer_segment": "Consumer",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 4.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2017-08-06T06:22:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T61596-611",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Aquitania-Lemos\u00edn-Poitou-Charentes",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-06-18T03:28:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T73648-22510",
+    "order": {
+      "shipping_mode": "Same Day",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Indonesia",
+      "order_state": "Sumatra Septentrional",
+      "customer_segment": "Home Office",
+      "department_name": "Discs Shop",
+      "category_name": "Video Games",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 0.0,
+      "product_price": 39.75,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.090000004,
+      "order_date": "2017-12-11T01:49:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.0449,
+      "delay_p50": -0.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T75716-24491",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Indonesia",
+      "order_state": "Sumatra Meridional",
+      "customer_segment": "Corporate",
+      "department_name": "Pet Shop",
+      "category_name": "Pet Supplies",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 84.40000153,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.0,
+      "order_date": "2018-01-10T06:20:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.8038,
+      "delay_p50": 1.9528,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T76022-24778",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Oceania",
+      "order_country": "Australia",
+      "order_state": "Queensland",
+      "customer_segment": "Home Office",
+      "department_name": "Fan Shop",
+      "category_name": "Toys",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 11.53999996,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.01,
+      "order_date": "2018-01-14T17:32:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3999,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T61331-65",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "LATAM",
+      "order_region": "South America",
+      "order_country": "Brasil",
+      "order_state": "Bah\u00eda",
+      "customer_segment": "Home Office",
+      "department_name": "Outdoors",
+      "category_name": "Kids' Golf Clubs",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 99.94999695,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.150000006,
+      "order_date": "2017-06-14T06:37:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3955,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T76414-25154",
+    "order": {
+      "shipping_mode": "Same Day",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Indonesia",
+      "order_state": "Jambi",
+      "customer_segment": "Consumer",
+      "department_name": "Discs Shop",
+      "category_name": "Video Games",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 0.0,
+      "product_price": 39.75,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.059999999,
+      "order_date": "2018-01-20T10:52:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.047,
+      "delay_p50": -0.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T67207-13917",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Dinamarca",
+      "order_state": "Jutlandia Central",
+      "customer_segment": "Corporate",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.119999997,
+      "order_date": "2017-09-08T01:15:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63111-4171",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Norte-Paso de Calais-Picard\u00eda",
+      "customer_segment": "Home Office",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.07,
+      "order_date": "2017-07-10T06:14:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3998,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T67591-14875",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-09-13T15:47:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63441-4947",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Fishing",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 399.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.25,
+      "order_date": "2017-07-15T01:51:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T67078-13630",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Corporate",
+      "department_name": "Outdoors",
+      "category_name": "Golf Gloves",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 249.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.200000003,
+      "order_date": "2017-09-06T04:03:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.4064,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66351-11908",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.159999996,
+      "order_date": "2017-08-26T13:21:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.7983,
+      "delay_p50": 1.9464,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T66597-12498",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Hamburgo",
+      "customer_segment": "Consumer",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.01,
+      "order_date": "2017-08-30T03:32:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T70081-19104",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Corporate",
+      "department_name": "Apparel",
+      "category_name": "Children's Clothing",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 357.1000061,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-10-20T00:08:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T73018-21909",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Filipinas",
+      "order_state": "Capital Nacional",
+      "customer_segment": "Consumer",
+      "department_name": "Pet Shop",
+      "category_name": "Pet Supplies",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 84.40000153,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2017-12-01T21:06:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.4051,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63961-6205",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Baden-Wurtemberg",
+      "customer_segment": "Corporate",
+      "department_name": "Golf",
+      "category_name": "Shop By Sport",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 39.99000168,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.100000001,
+      "order_date": "2017-07-22T16:02:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.434,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T67006-13451",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Escocia",
+      "customer_segment": "Home Office",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2017-09-05T02:50:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.8086,
+      "delay_p50": 1.9986,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T63092-4132",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Baja Sajonia",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Water Sports",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 199.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.119999997,
+      "order_date": "2017-07-09T23:35:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4101,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T67211-13926",
+    "order": {
+      "shipping_mode": "Same Day",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 0.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.150000006,
+      "order_date": "2017-09-08T02:39:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.0513,
+      "delay_p50": -0.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T74618-23440",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Eastern Asia",
+      "order_country": "China",
+      "order_state": "Chongqing",
+      "customer_segment": "Consumer",
+      "department_name": "Technology",
+      "category_name": "Consumer Electronics",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 252.8800049,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2017-12-25T05:39:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.3976,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T71992-20927",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "South Asia",
+      "order_country": "India",
+      "order_state": "Guyarat",
+      "customer_segment": "Consumer",
+      "department_name": "Outdoors",
+      "category_name": "Garden",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 532.5800171,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.150000006,
+      "order_date": "2017-11-16T21:39:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4766,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T72883-21780",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Eastern Asia",
+      "order_country": "China",
+      "order_state": "Hubei",
+      "customer_segment": "Consumer",
+      "department_name": "Pet Shop",
+      "category_name": "Pet Supplies",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 84.40000153,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.159999996,
+      "order_date": "2017-11-29T21:48:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T67471-14563",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Aquitania-Lemos\u00edn-Poitou-Charentes",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Water Sports",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 199.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.159999996,
+      "order_date": "2017-09-11T21:44:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4058,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66171-11490",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Austria",
+      "order_state": "Viena",
+      "customer_segment": "Consumer",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 4.0,
+      "order_item_discount_rate": 0.100000001,
+      "order_date": "2017-08-23T22:17:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4037,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63263-4529",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Isla de Francia",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.25,
+      "order_date": "2017-07-12T11:29:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63947-6166",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Consumer",
+      "department_name": "Fitness",
+      "category_name": "Lacrosse",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.07,
+      "order_date": "2017-07-22T11:07:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4041,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T72708-21613",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "South Asia",
+      "order_country": "India",
+      "order_state": "Maharashtra",
+      "customer_segment": "Corporate",
+      "department_name": "Discs Shop",
+      "category_name": "Music",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 260.6499939,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.25,
+      "order_date": "2017-11-27T08:30:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.3976,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T61771-980",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Berl\u00edn",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.180000007,
+      "order_date": "2017-06-20T16:46:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.7976,
+      "delay_p50": 2.0075,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T64596-7669",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Portugal",
+      "order_state": "Porto",
+      "customer_segment": "Consumer",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 4.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2017-07-31T22:30:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.4,
+      "delay_p50": -0.1889,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66623-12563",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-08-30T12:39:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66233-11650",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Bavaria",
+      "customer_segment": "Corporate",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.170000002,
+      "order_date": "2017-08-24T20:01:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": 0.0
+    },
+    "model": {
+      "p_late": 0.4101,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66327-11844",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Italia",
+      "order_state": "Campania",
+      "customer_segment": "Corporate",
+      "department_name": "Golf",
+      "category_name": "Shop By Sport",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 39.99000168,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.25,
+      "order_date": "2017-08-26T04:57:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3942,
+      "delay_p50": 0.0456,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T72547-21459",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "South Asia",
+      "order_country": "India",
+      "order_state": "Karnataka",
+      "customer_segment": "Corporate",
+      "department_name": "Discs Shop",
+      "category_name": "Music",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 260.6499939,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.200000003,
+      "order_date": "2017-11-25T00:05:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T65866-10711",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Bremen",
+      "customer_segment": "Home Office",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 4.0,
+      "order_item_discount_rate": 0.150000006,
+      "order_date": "2017-08-19T11:26:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T67586-14859",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Baden-Wurtemberg",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.170000002,
+      "order_date": "2017-09-13T14:02:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.413,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66817-13010",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Home Office",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.059999999,
+      "order_date": "2017-09-02T08:37:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4001,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T77001-25723",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "South Asia",
+      "order_country": "India",
+      "order_state": "Maharashtra",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Women's Clothing",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 215.8200073,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.0,
+      "order_date": "2018-01-29T00:31:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -2.0
+    },
+    "model": {
+      "p_late": 0.3999,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T68112-16125",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Aquitania-Lemos\u00edn-Poitou-Charentes",
+      "customer_segment": "Consumer",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.059999999,
+      "order_date": "2017-09-21T06:19:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T64137-6650",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Italia",
+      "order_state": "Lombard\u00eda",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-07-25T05:41:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.357,
+      "delay_p50": -0.1034,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66737-12822",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Home Office",
+      "department_name": "Fan Shop",
+      "category_name": "Water Sports",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 199.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.01,
+      "order_date": "2017-09-01T04:35:00"
+    },
+    "actual": {
+      "is_late": 0,
+      "delay_days": -1.0
+    },
+    "model": {
+      "p_late": 0.4001,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T62760-3337",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Berl\u00edn",
+      "customer_segment": "Consumer",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.150000006,
+      "order_date": "2017-07-05T03:16:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.4,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T68670-17447",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Austria",
+      "order_state": "Viena",
+      "customer_segment": "Corporate",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 50.0,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.119999997,
+      "order_date": "2017-09-29T09:48:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 4.0
+    },
+    "model": {
+      "p_late": 0.7875,
+      "delay_p50": 1.9943,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T70023-19050",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Suecia",
+      "order_state": "Estocolmo",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Children's Clothing",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 357.1000061,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.180000007,
+      "order_date": "2017-10-19T03:49:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T68157-16239",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Centro-Valle de Loira",
+      "customer_segment": "Home Office",
+      "department_name": "Golf",
+      "category_name": "Shop By Sport",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 39.99000168,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.100000001,
+      "order_date": "2017-09-21T22:04:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T74317-23152",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Filipinas",
+      "order_state": "Capital Nacional",
+      "customer_segment": "Consumer",
+      "department_name": "Discs Shop",
+      "category_name": "CDs",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 11.28999996,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2017-12-20T20:12:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T71749-20695",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Eastern Asia",
+      "order_country": "China",
+      "order_state": "Guangdong",
+      "customer_segment": "Consumer",
+      "department_name": "Outdoors",
+      "category_name": "Garden",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 532.5800171,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.029999999,
+      "order_date": "2017-11-13T08:31:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.3976,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T64356-7134",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Provenza-Alpes-Costa Azul",
+      "customer_segment": "Home Office",
+      "department_name": "Outdoors",
+      "category_name": "Kids' Golf Clubs",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 199.0,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.180000007,
+      "order_date": "2017-07-28T10:25:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9987,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T67465-14544",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Grecia",
+      "order_state": "Attica",
+      "customer_segment": "Consumer",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.200000003,
+      "order_date": "2017-09-11T19:38:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.4036,
+      "delay_p50": -0.0479,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T65444-9708",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "B\u00e9lgica",
+      "order_state": "Limburgo",
+      "customer_segment": "Corporate",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.07,
+      "order_date": "2017-08-13T07:35:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.4661,
+      "delay_p50": 0.5623,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63015-3952",
+    "order": {
+      "shipping_mode": "Same Day",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Provenza-Alpes-Costa Azul",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 0.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.25,
+      "order_date": "2017-07-08T20:36:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9482,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T68869-17923",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Corporate",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.180000007,
+      "order_date": "2017-10-02T07:31:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 3.0
+    },
+    "model": {
+      "p_late": 0.819,
+      "delay_p50": 1.9195,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T62279-2203",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Hamburgo",
+      "customer_segment": "Corporate",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 50.0,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.159999996,
+      "order_date": "2017-06-28T02:45:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9987,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T68375-16768",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Berl\u00edn",
+      "customer_segment": "Home Office",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 4.0,
+      "order_item_discount_rate": 0.170000002,
+      "order_date": "2017-09-25T02:27:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.4021,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T72174-21103",
+    "order": {
+      "shipping_mode": "Same Day",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Filipinas",
+      "order_state": "Capital Nacional",
+      "customer_segment": "Consumer",
+      "department_name": "Health and Beauty",
+      "category_name": "Health and Beauty",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 0.0,
+      "product_price": 293.0400085,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.119999997,
+      "order_date": "2017-11-19T13:25:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9466,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T62140-1868",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Italia",
+      "order_state": "Lacio",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.170000002,
+      "order_date": "2017-06-26T02:03:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.3973,
+      "delay_p50": -0.037,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T62655-3087",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Madrid",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.159999996,
+      "order_date": "2017-07-03T14:29:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.4082,
+      "delay_p50": -0.0862,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63754-5690",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Isla de Francia",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.25,
+      "order_date": "2017-07-19T15:30:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 3.0
+    },
+    "model": {
+      "p_late": 0.7976,
+      "delay_p50": 2.0031,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T62254-2152",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Pa\u00edses Bajos",
+      "order_state": "Brabante Septentrional",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.170000002,
+      "order_date": "2017-06-27T17:59:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.4037,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T64033-6387",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Corporate",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 50.0,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2017-07-23T17:15:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.7903,
+      "delay_p50": 1.9519,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T68069-16017",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Bavaria",
+      "customer_segment": "Corporate",
+      "department_name": "Outdoors",
+      "category_name": "Golf Gloves",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 299.9899902,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.0,
+      "order_date": "2017-09-20T15:15:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T61589-606",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 4.0,
+      "order_item_discount_rate": 0.01,
+      "order_date": "2017-06-18T01:01:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T68880-17945",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Isla de Francia",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.01,
+      "order_date": "2017-10-02T11:22:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.4045,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T74311-23146",
+    "order": {
+      "shipping_mode": "Same Day",
+      "market": "Pacific Asia",
+      "order_region": "Oceania",
+      "order_country": "Australia",
+      "order_state": "Australia Occidental",
+      "customer_segment": "Consumer",
+      "department_name": "Discs Shop",
+      "category_name": "CDs",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 0.0,
+      "product_price": 11.28999996,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.119999997,
+      "order_date": "2017-12-20T18:06:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9466,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T64031-6378",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Andaluc\u00eda",
+      "customer_segment": "Home Office",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.090000004,
+      "order_date": "2017-07-23T16:33:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T63940-6150",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Italia",
+      "order_state": "V\u00e9neto",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Water Sports",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 199.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-07-22T08:40:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 4.0
+    },
+    "model": {
+      "p_late": 0.7859,
+      "delay_p50": 1.9027,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T62877-3623",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.0,
+      "order_date": "2017-07-06T20:15:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.8107,
+      "delay_p50": 2.0049,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T70444-19451",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Madrid",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Children's Clothing",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 357.1000061,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.090000004,
+      "order_date": "2017-10-25T07:19:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 3.0
+    },
+    "model": {
+      "p_late": 0.7915,
+      "delay_p50": 1.999,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T62007-1552",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Sajonia",
+      "customer_segment": "Corporate",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 50.0,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-06-24T03:27:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9987,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T62404-2478",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Bavaria",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.090000004,
+      "order_date": "2017-06-29T22:33:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 3.0
+    },
+    "model": {
+      "p_late": 0.77,
+      "delay_p50": 2.0054,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T75100-23898",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Pacific Asia",
+      "order_region": "Oceania",
+      "order_country": "Australia",
+      "order_state": "Queensland",
+      "customer_segment": "Home Office",
+      "department_name": "Outdoors",
+      "category_name": "Garden",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 532.5800171,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.150000006,
+      "order_date": "2018-01-01T06:31:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 4.0
+    },
+    "model": {
+      "p_late": 0.8236,
+      "delay_p50": 1.8378,
+      "delay_p90": 3.9031
+    }
+  },
+  {
+    "sample_id": "T63724-5626",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Suiza",
+      "order_state": "Z\u00farich",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.01,
+      "order_date": "2017-07-19T05:00:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63210-4411",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Bremen",
+      "customer_segment": "Corporate",
+      "department_name": "Outdoors",
+      "category_name": "Men's Golf Clubs",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.07,
+      "order_date": "2017-07-11T16:55:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T67392-14347",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Italia",
+      "order_state": "Lacio",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Water Sports",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 199.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.0,
+      "order_date": "2017-09-10T18:04:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T68435-16909",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Isla de Francia",
+      "customer_segment": "Consumer",
+      "department_name": "Outdoors",
+      "category_name": "Kids' Golf Clubs",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 399.9899902,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.100000001,
+      "order_date": "2017-09-25T23:28:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.4048,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63495-5078",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Home Office",
+      "department_name": "Outdoors",
+      "category_name": "Golf Shoes",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 108.0,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.180000007,
+      "order_date": "2017-07-15T20:46:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 4.0
+    },
+    "model": {
+      "p_late": 0.8153,
+      "delay_p50": 2.0577,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T69144-18208",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Provenza-Alpes-Costa Azul",
+      "customer_segment": "Consumer",
+      "department_name": "Book Shop",
+      "category_name": "Books",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 31.07999992,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.07,
+      "order_date": "2017-10-06T07:52:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9987,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T61759-959",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Breta\u00f1a",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.200000003,
+      "order_date": "2017-06-20T12:34:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T76789-25516",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Singapur",
+      "order_state": "Singapur",
+      "customer_segment": "Home Office",
+      "department_name": "Discs Shop",
+      "category_name": "Video Games",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 39.75,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.100000001,
+      "order_date": "2018-01-25T22:15:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66765-12880",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Provenza-Alpes-Costa Azul",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Fishing",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 399.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.050000001,
+      "order_date": "2017-09-01T14:24:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 4.0
+    },
+    "model": {
+      "p_late": 0.8071,
+      "delay_p50": 2.1384,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T65283-9320",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Provenza-Alpes-Costa Azul",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Fishing",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 399.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2017-08-10T23:11:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.804,
+      "delay_p50": 2.046,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T75339-24127",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Pacific Asia",
+      "order_region": "Eastern Asia",
+      "order_country": "China",
+      "order_state": "Heilongjiang",
+      "customer_segment": "Consumer",
+      "department_name": "Discs Shop",
+      "category_name": "Music",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 260.6499939,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2018-01-04T18:15:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T61459-318",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "LATAM",
+      "order_region": "South America",
+      "order_country": "Brasil",
+      "order_state": "Pernambuco",
+      "customer_segment": "Home Office",
+      "department_name": "Outdoors",
+      "category_name": "Kids' Golf Clubs",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 199.0,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.029999999,
+      "order_date": "2017-06-16T03:28:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.3977,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T67370-14305",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Provenza-Alpes-Costa Azul",
+      "customer_segment": "Home Office",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.159999996,
+      "order_date": "2017-09-10T10:21:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.3967,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T61516-442",
+    "order": {
+      "shipping_mode": "Same Day",
+      "market": "LATAM",
+      "order_region": "South America",
+      "order_country": "Brasil",
+      "order_state": "Mara\u00f1\u00f3n",
+      "customer_segment": "Home Office",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 0.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.170000002,
+      "order_date": "2017-06-16T23:26:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.951,
+      "delay_p50": 0.9896,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T66287-11757",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Valenciana",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.0,
+      "order_date": "2017-08-25T14:56:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.7685,
+      "delay_p50": 1.9968,
+      "delay_p90": 3.95
+    }
+  },
+  {
+    "sample_id": "T62120-1821",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Finlandia",
+      "order_state": "Finlandia del Sudoeste",
+      "customer_segment": "Home Office",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 4.0,
+      "order_item_discount_rate": 0.059999999,
+      "order_date": "2017-06-25T19:03:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T68295-16560",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Home Office",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.07,
+      "order_date": "2017-09-23T22:25:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 4.0
+    },
+    "model": {
+      "p_late": 0.7937,
+      "delay_p50": 1.9511,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T63492-5071",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Consumer",
+      "department_name": "Outdoors",
+      "category_name": "Golf Gloves",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 179.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2017-07-15T19:43:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.8132,
+      "delay_p50": 2.0074,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T69255-18317",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Baby",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 59.08000183,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.090000004,
+      "order_date": "2017-10-07T22:45:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.4165,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T68330-16645",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Fishing",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 399.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.0,
+      "order_date": "2017-09-24T10:41:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.3955,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T65859-10694",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Ceuta",
+      "customer_segment": "Corporate",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.059999999,
+      "order_date": "2017-08-19T08:59:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 3.0
+    },
+    "model": {
+      "p_late": 0.7915,
+      "delay_p50": 2.0024,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T72941-21834",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Pacific Asia",
+      "order_region": "Eastern Asia",
+      "order_country": "China",
+      "order_state": "Qinghai",
+      "customer_segment": "Corporate",
+      "department_name": "Pet Shop",
+      "category_name": "Pet Supplies",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 84.40000153,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.100000001,
+      "order_date": "2017-11-30T18:07:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T68851-17889",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Languedoc-Rosell\u00f3n-Mediod\u00eda-Pirineos",
+      "customer_segment": "Consumer",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.180000007,
+      "order_date": "2017-10-02T01:13:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9987,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T76170-24920",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Pacific Asia",
+      "order_region": "Oceania",
+      "order_country": "Pap\u00faa Nueva Guinea",
+      "order_state": "Capital Nacional",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Toys",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 11.53999996,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.180000007,
+      "order_date": "2018-01-16T21:23:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T66861-13113",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Catalu\u00f1a",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.01,
+      "order_date": "2017-09-03T00:02:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9987,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T63649-5436",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Isla de Francia",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.0,
+      "order_date": "2017-07-18T02:43:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.4,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T73170-22053",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Pacific Asia",
+      "order_region": "Southeast Asia",
+      "order_country": "Indonesia",
+      "order_state": "Java Oriental",
+      "customer_segment": "Consumer",
+      "department_name": "Fitness",
+      "category_name": "Sporting Goods",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 327.75,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.180000007,
+      "order_date": "2017-12-04T02:21:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9987,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T67385-14329",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Italia",
+      "order_state": "Emilia-Roma\u00f1a",
+      "customer_segment": "Corporate",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.0,
+      "order_date": "2017-09-10T15:37:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.3938,
+      "delay_p50": 0.0567,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T68844-17875",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Berl\u00edn",
+      "customer_segment": "Corporate",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2017-10-01T22:46:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.4147,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63358-4759",
+    "order": {
+      "shipping_mode": "Same Day",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Consumer",
+      "department_name": "Outdoors",
+      "category_name": "Kids' Golf Clubs",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 0.0,
+      "product_price": 89.98999786,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2017-07-13T20:46:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9484,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T69055-18120",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Italia",
+      "order_state": "V\u00e9neto",
+      "customer_segment": "Corporate",
+      "department_name": "Book Shop",
+      "category_name": "Books",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 31.07999992,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.059999999,
+      "order_date": "2017-10-05T00:41:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 4.0
+    },
+    "model": {
+      "p_late": 0.8087,
+      "delay_p50": 1.9007,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T64864-8332",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Isla de Francia",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.01,
+      "order_date": "2017-08-04T20:23:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T74049-22898",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Oceania",
+      "order_country": "Australia",
+      "order_state": "Queensland",
+      "customer_segment": "Consumer",
+      "department_name": "Book Shop",
+      "category_name": "Books",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 31.07999992,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-12-16T22:18:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.3999,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T76879-25604",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "South Asia",
+      "order_country": "India",
+      "order_state": "Andhra Pradesh",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Women's Clothing",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 215.8200073,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.170000002,
+      "order_date": "2018-01-27T05:47:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.3955,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T65459-9751",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Pa\u00edses del Loira",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.119999997,
+      "order_date": "2017-08-13T12:51:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.4037,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T62031-1602",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Home Office",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.0,
+      "order_date": "2017-06-24T11:52:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9987,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T63022-3970",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Isla de Francia",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.029999999,
+      "order_date": "2017-07-08T23:03:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.8093,
+      "delay_p50": 2.0054,
+      "delay_p90": 3.9525
+    }
+  },
+  {
+    "sample_id": "T61440-273",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "LATAM",
+      "order_region": "South America",
+      "order_country": "Brasil",
+      "order_state": "Mara\u00f1\u00f3n",
+      "customer_segment": "Home Office",
+      "department_name": "Fan Shop",
+      "category_name": "Water Sports",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 199.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.100000001,
+      "order_date": "2017-06-15T20:49:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.091
+    }
+  },
+  {
+    "sample_id": "T73822-22679",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Pacific Asia",
+      "order_region": "Eastern Asia",
+      "order_country": "China",
+      "order_state": "Shangh\u00e1i",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Women's Clothing",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 215.8200073,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.059999999,
+      "order_date": "2017-12-13T14:47:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.8232,
+      "delay_p50": 2.1753,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T63366-4779",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Hamburgo",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2017-07-13T23:34:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T64004-6314",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Consumer",
+      "department_name": "Fan Shop",
+      "category_name": "Water Sports",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 199.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.119999997,
+      "order_date": "2017-07-23T07:06:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.3955,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T63296-4612",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Andaluc\u00eda",
+      "customer_segment": "Corporate",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2017-07-12T23:03:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T65784-10538",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Pa\u00edses Bajos",
+      "order_state": "Groningen",
+      "customer_segment": "Home Office",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 50.0,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.07,
+      "order_date": "2017-08-18T06:42:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 3.0
+    },
+    "model": {
+      "p_late": 0.7969,
+      "delay_p50": 2.0037,
+      "delay_p90": 3.629
+    }
+  },
+  {
+    "sample_id": "T71963-20899",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Pacific Asia",
+      "order_region": "Eastern Asia",
+      "order_country": "China",
+      "order_state": "Pek\u00edn",
+      "customer_segment": "Corporate",
+      "department_name": "Outdoors",
+      "category_name": "Garden",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 532.5800171,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.050000001,
+      "order_date": "2017-11-16T11:29:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.8049,
+      "delay_p50": 2.2698,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T71482-20438",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Valenciana",
+      "customer_segment": "Consumer",
+      "department_name": "Discs Shop",
+      "category_name": "DVDs",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 164.3800049,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.25,
+      "order_date": "2017-11-09T10:58:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.7885,
+      "delay_p50": 1.9999,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T66964-13358",
+    "order": {
+      "shipping_mode": "Same Day",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Bavaria",
+      "customer_segment": "Corporate",
+      "department_name": "Footwear",
+      "category_name": "Boxing & MMA",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 0.0,
+      "product_price": 94.98999786,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.25,
+      "order_date": "2017-09-04T12:07:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9493,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T62679-3144",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Baja Sajonia",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.07,
+      "order_date": "2017-07-03T22:53:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.4169,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T67499-14642",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Cleats",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 59.99000168,
+      "order_item_quantity": 4.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-09-12T07:33:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.3955,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T66176-11504",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Corporate",
+      "department_name": "Fan Shop",
+      "category_name": "Indoor/Outdoor Games",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 49.97999954,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.039999999,
+      "order_date": "2017-08-24T00:03:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9987,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T62453-2562",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Home Office",
+      "department_name": "Fan Shop",
+      "category_name": "Water Sports",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 199.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2017-06-30T15:43:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T62820-3488",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Irlanda",
+      "order_state": "Dubl\u00edn",
+      "customer_segment": "Home Office",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.170000002,
+      "order_date": "2017-07-06T00:17:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9987,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T75613-24391",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Pacific Asia",
+      "order_region": "South Asia",
+      "order_country": "Pakist\u00e1n",
+      "order_state": "Punyab",
+      "customer_segment": "Consumer",
+      "department_name": "Pet Shop",
+      "category_name": "Pet Supplies",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 84.40000153,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.159999996,
+      "order_date": "2018-01-08T18:15:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T66446-12149",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Hesse",
+      "customer_segment": "Corporate",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 50.0,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.150000006,
+      "order_date": "2017-08-27T22:38:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T75394-24180",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "South Asia",
+      "order_country": "India",
+      "order_state": "Bihar",
+      "customer_segment": "Corporate",
+      "department_name": "Discs Shop",
+      "category_name": "Music",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 260.6499939,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.01,
+      "order_date": "2018-01-05T13:31:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T68568-17202",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Isla de Francia",
+      "customer_segment": "Home Office",
+      "department_name": "Fan Shop",
+      "category_name": "Water Sports",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 199.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.119999997,
+      "order_date": "2017-09-27T22:04:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T64549-7560",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Isla de Francia",
+      "customer_segment": "Consumer",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 4.0,
+      "order_item_discount_rate": 0.25,
+      "order_date": "2017-07-31T06:02:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 3.0
+    },
+    "model": {
+      "p_late": 0.7775,
+      "delay_p50": 1.9191,
+      "delay_p90": 3.95
+    }
+  },
+  {
+    "sample_id": "T63605-5327",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Italia",
+      "order_state": "Emilia-Roma\u00f1a",
+      "customer_segment": "Home Office",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.029999999,
+      "order_date": "2017-07-17T11:18:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.4185,
+      "delay_p50": -0.2314,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T71144-20123",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Irlanda",
+      "order_state": "Dubl\u00edn",
+      "customer_segment": "Corporate",
+      "department_name": "Apparel",
+      "category_name": "Crafts",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 461.480011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2017-11-04T12:33:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.4061,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T73763-22621",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Pacific Asia",
+      "order_region": "South Asia",
+      "order_country": "India",
+      "order_state": "Uttar Pradesh",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Women's Clothing",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 215.8200073,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-12-12T18:06:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T62473-2623",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Centro-Valle de Loira",
+      "customer_segment": "Consumer",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 50.0,
+      "order_item_quantity": 5.0,
+      "order_item_discount_rate": 0.200000003,
+      "order_date": "2017-06-30T22:43:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.7731,
+      "delay_p50": 2.0057,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T61585-596",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Northern Europe",
+      "order_country": "Reino Unido",
+      "order_state": "Inglaterra",
+      "customer_segment": "Corporate",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 50.0,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.129999995,
+      "order_date": "2017-06-17T23:37:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.4014,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T76224-24974",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_region": "Oceania",
+      "order_country": "Australia",
+      "order_state": "Queensland",
+      "customer_segment": "Consumer",
+      "department_name": "Discs Shop",
+      "category_name": "Video Games",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 39.75,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.200000003,
+      "order_date": "2018-01-17T16:18:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.4115,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T74733-23547",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Pacific Asia",
+      "order_region": "South Asia",
+      "order_country": "India",
+      "order_state": "Jharkhand",
+      "customer_segment": "Home Office",
+      "department_name": "Apparel",
+      "category_name": "Crafts",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 461.480011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.180000007,
+      "order_date": "2017-12-26T21:56:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T64402-7245",
+    "order": {
+      "shipping_mode": "Second Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Baden-Wurtemberg",
+      "customer_segment": "Corporate",
+      "department_name": "Golf",
+      "category_name": "Women's Apparel",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 2.0,
+      "product_price": 50.0,
+      "order_item_quantity": 2.0,
+      "order_item_discount_rate": 0.180000007,
+      "order_date": "2017-07-29T02:32:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.7847,
+      "delay_p50": 1.95,
+      "delay_p90": 4.0
+    }
+  },
+  {
+    "sample_id": "T68316-16619",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Francia",
+      "order_state": "Norte-Paso de Calais-Picard\u00eda",
+      "customer_segment": "Consumer",
+      "department_name": "Fitness",
+      "category_name": "Basketball",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 299.9899902,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.119999997,
+      "order_date": "2017-09-24T05:47:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9987,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T68969-18036",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Berl\u00edn",
+      "customer_segment": "Consumer",
+      "department_name": "Book Shop",
+      "category_name": "Books",
+      "payment_type": "CASH",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 31.07999992,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.02,
+      "order_date": "2017-10-03T18:33:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.4137,
+      "delay_p50": 0.0,
+      "delay_p90": 2.0
+    }
+  },
+  {
+    "sample_id": "T61877-1212",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Western Europe",
+      "order_country": "Alemania",
+      "order_state": "Renania del Norte-Westfalia",
+      "customer_segment": "Consumer",
+      "department_name": "Footwear",
+      "category_name": "Cardio Equipment",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 99.98999786,
+      "order_item_quantity": 3.0,
+      "order_item_discount_rate": 0.100000001,
+      "order_date": "2017-06-22T05:55:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9987,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T74189-23028",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Pacific Asia",
+      "order_region": "Eastern Asia",
+      "order_country": "China",
+      "order_state": "Sichuan",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Baby",
+      "payment_type": "DEBIT",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 59.08000183,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.200000003,
+      "order_date": "2017-12-18T23:21:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T64231-6861",
+    "order": {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Italia",
+      "order_state": "Emilia-Roma\u00f1a",
+      "customer_segment": "Consumer",
+      "department_name": "Apparel",
+      "category_name": "Men's Footwear",
+      "payment_type": "TRANSFER",
+      "days_for_shipment_scheduled": 1.0,
+      "product_price": 129.9900055,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.050000001,
+      "order_date": "2017-07-26T14:37:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 1.0
+    },
+    "model": {
+      "p_late": 0.9988,
+      "delay_p50": 1.0,
+      "delay_p90": 1.0165
+    }
+  },
+  {
+    "sample_id": "T62355-2368",
+    "order": {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_region": "Southern Europe",
+      "order_country": "Espa\u00f1a",
+      "order_state": "Islas Baleares",
+      "customer_segment": "Home Office",
+      "department_name": "Fan Shop",
+      "category_name": "Camping & Hiking",
+      "payment_type": "PAYMENT",
+      "days_for_shipment_scheduled": 4.0,
+      "product_price": 299.980011,
+      "order_item_quantity": 1.0,
+      "order_item_discount_rate": 0.050000001,
+      "order_date": "2017-06-29T05:23:00"
+    },
+    "actual": {
+      "is_late": 1,
+      "delay_days": 2.0
+    },
+    "model": {
+      "p_late": 0.3955,
+      "delay_p50": -1.0855,
+      "delay_p90": 2.0
+    }
+  }
+]

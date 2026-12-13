@@ -1,0 +1,17 @@
+# Must match the versions used to train/export the bundle (see model-bundle/metadata.json)
+scikit-learn==1.7.2
+xgboost==3.1.3
+pandas==2.3.3
+numpy==2.2.6
+joblib>=1.4
+
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+python-multipart>=0.0.9
+python-dotenv>=1.0
+openai>=1.68
+
+# testing
+pytest>=8.0
+httpx>=0.27

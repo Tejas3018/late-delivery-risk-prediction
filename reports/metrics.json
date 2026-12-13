@@ -1,0 +1,189 @@
+{
+  "classifier_validation": {
+    "majority": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.5658,
+      "f1": 0.7227,
+      "precision": 0.5658,
+      "recall_late": 1.0,
+      "accuracy": 0.5658,
+      "brier": 0.2457,
+      "threshold": 0.5
+    },
+    "shipping_mode_rule": {
+      "roc_auc": 0.735,
+      "pr_auc": 0.7748,
+      "f1": 0.6599,
+      "precision": 0.8771,
+      "recall_late": 0.5289,
+      "accuracy": 0.6915,
+      "brier": 0.1912,
+      "threshold": 0.5
+    },
+    "logistic_regression": {
+      "roc_auc": 0.7426,
+      "pr_auc": 0.8306,
+      "f1": 0.6891,
+      "precision": 0.8131,
+      "recall_late": 0.5979,
+      "accuracy": 0.6947,
+      "brier": 0.1924,
+      "threshold": 0.5
+    },
+    "decision_tree_d4": {
+      "roc_auc": 0.7703,
+      "pr_auc": 0.7997,
+      "f1": 0.6973,
+      "precision": 0.8858,
+      "recall_late": 0.5749,
+      "accuracy": 0.7175,
+      "brier": 0.1778,
+      "threshold": 0.5
+    },
+    "xgboost": {
+      "roc_auc": 0.7756,
+      "pr_auc": 0.8458,
+      "f1": 0.7002,
+      "precision": 0.8776,
+      "recall_late": 0.5825,
+      "accuracy": 0.7178,
+      "brier": 0.1779,
+      "threshold": 0.5
+    }
+  },
+  "classifier_test": {
+    "majority": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.5761,
+      "f1": 0.731,
+      "precision": 0.5761,
+      "recall_late": 1.0,
+      "accuracy": 0.5761,
+      "brier": 0.2442,
+      "threshold": 0.5
+    },
+    "shipping_mode_rule": {
+      "roc_auc": 0.7465,
+      "pr_auc": 0.7879,
+      "f1": 0.6704,
+      "precision": 0.8882,
+      "recall_late": 0.5384,
+      "accuracy": 0.6951,
+      "brier": 0.1878,
+      "threshold": 0.5
+    },
+    "logistic_regression": {
+      "roc_auc": 0.7522,
+      "pr_auc": 0.84,
+      "f1": 0.6854,
+      "precision": 0.8472,
+      "recall_late": 0.5755,
+      "accuracy": 0.6956,
+      "brier": 0.1892,
+      "threshold": 0.5
+    },
+    "decision_tree_d4": {
+      "roc_auc": 0.7771,
+      "pr_auc": 0.8095,
+      "f1": 0.7139,
+      "precision": 0.8974,
+      "recall_late": 0.5927,
+      "accuracy": 0.7263,
+      "brier": 0.1735,
+      "threshold": 0.5
+    },
+    "xgboost@0.5": {
+      "roc_auc": 0.7783,
+      "pr_auc": 0.8577,
+      "f1": 0.7138,
+      "precision": 0.8925,
+      "recall_late": 0.5946,
+      "accuracy": 0.7252,
+      "brier": 0.1737,
+      "threshold": 0.5
+    },
+    "xgboost@t*=0.41": {
+      "roc_auc": 0.7783,
+      "pr_auc": 0.8577,
+      "f1": 0.719,
+      "precision": 0.8036,
+      "recall_late": 0.6506,
+      "accuracy": 0.7071,
+      "brier": 0.1737,
+      "threshold": 0.41
+    },
+    "xgboost@f1opt=0.33": {
+      "roc_auc": 0.7783,
+      "pr_auc": 0.8577,
+      "f1": 0.7429,
+      "precision": 0.5916,
+      "recall_late": 0.9984,
+      "accuracy": 0.602,
+      "brier": 0.1737,
+      "threshold": 0.33
+    }
+  },
+  "regressor_validation": {
+    "global_quantiles": {
+      "mae_p50": 1.1451,
+      "pinball_p50": 0.5726,
+      "pinball_p90": 0.2589,
+      "p90_coverage": 0.925
+    },
+    "shipping_mode_quantiles": {
+      "mae_p50": 0.9833,
+      "pinball_p50": 0.4916,
+      "pinball_p90": 0.1632,
+      "p90_coverage": 1.0
+    },
+    "xgboost_quantile": {
+      "mae_p50": 0.96,
+      "pinball_p50": 0.48,
+      "pinball_p90": 0.1658,
+      "p90_coverage": 0.9622
+    }
+  },
+  "regressor_test": {
+    "global_quantiles": {
+      "mae_p50": 1.1415,
+      "pinball_p50": 0.5708,
+      "pinball_p90": 0.2612,
+      "p90_coverage": 0.9214
+    },
+    "shipping_mode_quantiles": {
+      "mae_p50": 0.9848,
+      "pinball_p50": 0.4924,
+      "pinball_p90": 0.1626,
+      "p90_coverage": 1.0
+    },
+    "xgboost_quantile": {
+      "mae_p50": 0.9574,
+      "pinball_p50": 0.4787,
+      "pinball_p90": 0.1633,
+      "p90_coverage": 0.9616
+    }
+  },
+  "business_test": {
+    "model policy (t*=0.41)": {
+      "upgrades": 11277.0,
+      "late_avoided": 6232.1,
+      "upgrade_spend": 111702.0,
+      "value_saved": 218123.5,
+      "net_value": 106421.5
+    },
+    "upgrade every order": {
+      "upgrades": 24472.0,
+      "late_avoided": 9884.0,
+      "upgrade_spend": 243652.0,
+      "value_saved": 345940.0,
+      "net_value": 102288.0
+    },
+    "oracle (perfect foresight)": {
+      "upgrades": 14120.0,
+      "late_avoided": 9884.0,
+      "upgrade_spend": 144180.0,
+      "value_saved": 345940.0,
+      "net_value": 201760.0
+    }
+  }
+}
