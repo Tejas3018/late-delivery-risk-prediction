@@ -249,6 +249,39 @@ Delay regressor: **MAE 0.96 days** (p50), p90 coverage 96.2%.
 
 Full analysis — assumptions, per-tier validation, limitations, roadmap — in [`reports/evaluation_report.md`](reports/evaluation_report.md).
 
+## Deploy (Render + Vercel)
+
+The repo is deploy-ready: [`render.yaml`](render.yaml) defines the API service, and the dashboard is a standard Next.js app.
+
+### 1. Frontend on Vercel (get the URL first)
+
+1. Go to [vercel.com](https://vercel.com) → **Add New… → Project** → import `Tejas3018/late-delivery-risk-prediction`.
+2. Set **Root Directory** to `dashboard` (Settings → General). Vercel auto-detects Next.js.
+3. Add an environment variable (Settings → Environment Variables):
+   | name | value |
+   |---|---|
+   | `NEXT_PUBLIC_API_URL` | `https://late-delivery-risk-api.onrender.com` *(fill in after step 2 — Render's URL)* |
+4. Deploy. Your site will be at **`https://late-delivery-risk-prediction.vercel.app`** (use this exact project name so the CORS step below matches).
+
+### 2. API on Render
+
+1. Go to [render.com](https://render.com) → **New → Blueprint** → connect the same GitHub repo.
+2. Render detects `render.yaml` and creates `late-delivery-risk-api` (free plan) automatically.
+3. Under the service's **Environment**, add a secret:
+   | key | value |
+   |---|---|
+   | `OPENAI_API_KEY` | `sk-...` *(optional — omit it and agents run on deterministic fallbacks)* |
+4. Create the service. URL will be **`https://late-delivery-api-xxxx.onrender.com`** (set this as `NEXT_PUBLIC_API_URL` in Vercel, then redeploy the frontend).
+5. Health check: `https://<your-render-url>/health` → `{"status":"ok", ...}`.
+
+> **CORS:** `render.yaml` already allows `https://late-delivery-risk-prediction.vercel.app`. If you picked a different Vercel project name, edit the `CORS_ORIGINS` env var in Render and it will restart automatically.
+
+### Free-tier notes
+
+- Render free web services **spin down after ~15 min idle** — the first API call after idle takes ~30–50 s (cold start); the dashboard's health pill recovers automatically.
+- `NEXT_PUBLIC_API_URL` is baked in at build time: change it → redeploy Vercel.
+- The `model-bundle/` (~1.6 MB) is committed to the repo, so no artifact upload is needed.
+
 ## Documents
 
 - [`PROJECT_DOCUMENT.md`](PROJECT_DOCUMENT.md) — problem, objectives, dataset, architecture, risks

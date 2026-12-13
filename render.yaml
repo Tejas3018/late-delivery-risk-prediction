@@ -1,0 +1,25 @@
+# Render Blueprint — deploys the FastAPI service as a free web service.
+# Create: Render Dashboard → New → Blueprint → connect the GitHub repo (this file is auto-detected).
+services:
+  - type: web
+    name: late-delivery-risk-api
+    runtime: python
+    plan: free
+    rootDir: api
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.11"
+      # Must include your Vercel URL, e.g. https://late-delivery-risk-prediction.vercel.app
+      - key: CORS_ORIGINS
+        value: https://late-delivery-risk-prediction.vercel.app,http://localhost:3000
+      # Optional: enables the LLM wording in agents 2-5. Without it the pipeline
+      # still runs end-to-end on deterministic fallbacks.
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: LLM_ENABLED
+        value: "true"
